@@ -39,11 +39,8 @@ class _VideoStreamPageState extends State<VideoStreamPage> {
         title: Text('Video Streaming in Flutter',style: GoogleFonts.montserrat(fontWeight: FontWeight.w600),),
       ),
       body: Center(
-        child: _videoPlayerController.value.isInitialized
-            ? Chewie(
-          controller: _chewieController,
-        )
-            : const CircularProgressIndicator(),
+        child: _videoPlayerController.value.isInitialized ?
+        Chewie(controller: _chewieController) : const CircularProgressIndicator(),
       ),
     );
   }
